@@ -1,0 +1,8 @@
+LIBRARY "dinput8.dll"
+EXPORTS
+    DirectInput8Create=AheadLibEx_DirectInput8Create @1
+    DllCanUnloadNow=AheadLibEx_DllCanUnloadNow @2
+    DllGetClassObject=AheadLibEx_DllGetClassObject @3
+    DllRegisterServer=AheadLibEx_DllRegisterServer @4
+    DllUnregisterServer=AheadLibEx_DllUnregisterServer @5
+    GetdfDIJoystick=AheadLibEx_GetdfDIJoystick @6
